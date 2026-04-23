@@ -38,11 +38,25 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
+      ],
+      "expo-sqlite"
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "c959468e-e37f-4ed6-ac6b-56f838766b64"
+      }
+    },
+    "owner": "emma3219",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/c959468e-e37f-4ed6-ac6b-56f838766b64"
     }
   }
 }
