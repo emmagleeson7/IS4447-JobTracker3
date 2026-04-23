@@ -1,50 +1,41 @@
-# Welcome to your Expo app 👋
+GitHub Repository URL:
+https://github.com/emmagleeson7/IS4447-JobTracker3
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
-## Get started
+Expo Links
 
-1. Install dependencies
+iOS
+QR Code
+![alt text](image.png)
 
-   ```bash
-   npm install
-   ```
+Page URL
+Update details Page URL
+https://expo.dev/preview/update?message=Final+submission&updateRuntimeVersion=1.0.0&createdAt=2026-04-23T13%3A03%3A13.636Z&slug=exp&projectId=c959468e-e37f-4ed6-ac6b-56f838766b64&group=4265b41a-aba2-453f-8e0e-fcaa8cff225b
 
-2. Start the app
+Update deep link URL
+exp://u.expo.dev/c959468e-e37f-4ed6-ac6b-56f838766b64/group/4265b41a-aba2-453f-8e0e-fcaa8cff225b
 
-   ```bash
-   npx expo start
-   ```
 
-In the output, you'll find options to open the app in a
+Android
+QR Code
+![alt text](image-1.png)
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Update details page URL:
+https://expo.dev/preview/update?message=Final+submission&updateRuntimeVersion=1.0.0&createdAt=2026-04-23T13%3A09%3A23.025Z&slug=exp&projectId=c959468e-e37f-4ed6-ac6b-56f838766b64&group=4664e723-fd4d-40fd-b4f9-97117b6bd404
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Update deep link URL:
+exp+://expo-development-client/?url=https%3A%2F%2Fu.expo.dev%2Fc959468e-e37f-4ed6-ac6b-56f838766b64%2Fgroup%2F4664e723-fd4d-40fd-b4f9-97117b6bd404
 
-## Get a fresh project
+App Name & Option
+Option C: Job Tracker
+Features include:
+Add, edit and delete applications
+Status tracking (applied, interviewing, offered, rejected)
+Category organisation
+Search and filtering
+Targets and progress tracking
+Dashboard with analytics and streak tracking
 
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Setup Instructions
+npm install
+npx expo start
